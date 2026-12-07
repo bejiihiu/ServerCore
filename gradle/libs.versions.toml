@@ -4,7 +4,7 @@
 # the newest release that is not a snapshot/eap, nothing more.
 [versions]
 # kotlinlang stable channel, maven central. 2.5.0 is planned for dec 2026
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # papermc maven-public: "-stable" is part of the version string, not a label we
 # add. 26.3 is the minecraft line and has to match the server we run
 folia-api = "26.3.build.27-stable"
